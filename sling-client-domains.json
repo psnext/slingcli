@@ -2,6 +2,7 @@
   "version": 1,
   "_comment": "Maps a client's main domain host to the host that mints its app token. Consumed by Sling CLI /s:client so users supply one domain instead of two. Keys are bare hosts (no scheme, no trailing slash) and must match the main domain exactly. Values are absolute https URLs. A client absent from this map falls back to the slingshot.<host> derivation and the manual prompt. PHASE-1 STOPGAP: removed with AGPM-6914 when app tokens are proxied through the main domain.",
   "domains": {
-    "sapientaiproducts.com": "https://slingshot.sapientaiproducts.com"
+    "sapientaiproducts.com": "https://slingshot.sapientaiproducts.com",
+    "uat.sapientaiproducts.com": "https://uat-slingshot.sapientaiproducts.com"
   }
 }
